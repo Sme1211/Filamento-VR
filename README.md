@@ -3,7 +3,7 @@
 Gioco VR per Meta Quest 2 di **Loft 3D Game**. Il tempo scorre solo quando ti muovi, e i nemici
 vengono stampati in 3D davanti a te, uno strato alla volta.
 
-[**Scarica l'ultima versione (1.6.2)**](https://github.com/Sme1211/Filamento-VR/raw/main/filamento-1.6.2.apk)
+[**Scarica l'ultima versione (2.0.0)**](https://github.com/Sme1211/Filamento-VR/raw/main/filamento-2.0.0.apk)
 
 Qui ci sono solo il programma pronto, le novità e le istruzioni. Il codice non è pubblicato.
 

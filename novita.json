@@ -1,10 +1,14 @@
 {
- "versione": "1.6.2",
- "byte": 82927183,
- "sha256": "b335dfa29e035b53994c1aeee3781e503022dcdc34594f4fbf405617b4a6604b",
+ "versione": "2.0.0",
+ "byte": 83036543,
+ "sha256": "3b6c2c23bbb5200e958cf54b36cc69b61e004181b73ace60994c7fd72ab50d1b",
  "novita": [
-  "Primo aggiornamento che si installa dal visore, senza PC",
-  "Alla riapertura il menu conferma la versione installata",
-  "Livelli, armi e nemici non cambiano"
+  "Tre mondi nuovi, 36 strati: Polvere, Cantiere e Orbita",
+  "Nove nemici nuovi e tre boss: il Sinter, la Gru e l'Anello",
+  "Stampa continua: a fine ondata scegli 1 di 3 potenziamenti",
+  "Sfide del giorno e della settimana, e 15 traguardi",
+  "Nozzle: la moneta del gioco. Si guadagna solo giocando",
+  "Negozio: colori per mani e armi, potenziamenti, statistiche",
+  "Se ti potenzi, si potenziano anche nemici e boss"
  ]
 }
