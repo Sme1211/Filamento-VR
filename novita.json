@@ -1,12 +1,10 @@
 {
- "versione": "1.6.1",
- "byte": 82926627,
- "sha256": "4f5063ae92ec8dad458a99ea2665fd68974871fef4a0ea69d1a991b733bcf3db",
+ "versione": "1.6.2",
+ "byte": 82927183,
+ "sha256": "b335dfa29e035b53994c1aeee3781e503022dcdc34594f4fbf405617b4a6604b",
  "novita": [
-  "Tiri di polso: ora contano con la loro vera forza",
-  "Lanci forti: se colpiscono, contano sempre",
-  "Lanci quasi giusti: arrivano, senza traiettorie innaturali",
-  "Piedi legati dagli Spaghetti: l'avviso compare ogni volta",
-  "Aggiornamenti dal visore, senza PC e senza cavo"
+  "Primo aggiornamento che si installa dal visore, senza PC",
+  "Alla riapertura il menu conferma la versione installata",
+  "Livelli, armi e nemici non cambiano"
  ]
 }
