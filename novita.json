@@ -1,14 +1,14 @@
 {
- "versione": "2.0.0",
- "byte": 83036543,
- "sha256": "3b6c2c23bbb5200e958cf54b36cc69b61e004181b73ace60994c7fd72ab50d1b",
+ "versione": "2.1.0",
+ "byte": 83118834,
+ "sha256": "9a80166df9c1c0577974e137185ade44cf8d526d556c863eb7dfd9ee19dd245a",
  "novita": [
-  "Tre mondi nuovi, 36 strati: Polvere, Cantiere e Orbita",
-  "Nove nemici nuovi e tre boss: il Sinter, la Gru e l'Anello",
-  "Stampa continua: a fine ondata scegli 1 di 3 potenziamenti",
-  "Sfide del giorno e della settimana, e 15 traguardi",
-  "Nozzle: la moneta del gioco. Si guadagna solo giocando",
-  "Negozio: colori per mani e armi, potenziamenti, statistiche",
-  "Se ti potenzi, si potenziano anche nemici e boss"
+  "Boss finale: la Slicer, cinque fasi in una sala che cambia",
+  "Battila e apri la campagna PLUS e il guanto stampante",
+  "Cinque stelle per strato: aprono le bobine e tre colori",
+  "Sale nuove: imboscate, macchine in movimento, buio, magazzini",
+  "Due fondine ai fianchi, e RIPRENDI dall'ultima porta",
+  "Vite: 4, 3 o 2. I nemici reggono piu' colpi, non alla testa",
+  "Quasi tutte le armi fanno qualcosa di nuovo"
  ]
 }
