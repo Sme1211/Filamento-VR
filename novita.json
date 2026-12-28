@@ -1,14 +1,12 @@
 {
- "versione": "2.1.0",
- "byte": 83118834,
- "sha256": "9a80166df9c1c0577974e137185ade44cf8d526d556c863eb7dfd9ee19dd245a",
+ "versione": "2.1.1",
+ "byte": 83122494,
+ "sha256": "76c222329441a406fe389a6909b3c91ea86a42eed0ffc0c43665cc906de3810e",
  "novita": [
-  "Boss finale: la Slicer, cinque fasi in una sala che cambia",
-  "Battila e apri la campagna PLUS e il guanto stampante",
-  "Cinque stelle per strato: aprono le bobine e tre colori",
-  "Sale nuove: imboscate, macchine in movimento, buio, magazzini",
-  "Due fondine ai fianchi, e RIPRENDI dall'ultima porta",
-  "Vite: 4, 3 o 2. I nemici reggono piu' colpi, non alla testa",
-  "Quasi tutte le armi fanno qualcosa di nuovo"
+  "Una stanza prima di ogni boss, con la porta che salva",
+  "Se muori contro il boss riparti da quella porta",
+  "A meta' vita il boss lascia sempre una vita",
+  "In PLUS la Slicer regge 20 colpi invece di 15",
+  "Dalla 2.1.0: la Slicer, PLUS, cinque stelle, due fondine"
  ]
 }
