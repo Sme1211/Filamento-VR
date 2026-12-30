@@ -31,3 +31,11 @@ Filamento. I progressi restano.
 Il gioco legge da questa pagina le novità e, se vuoi, scarica la versione nuova. Non manda dati tuoi,
 non ha account, pubblicità o statistiche. I progressi restano sul visore: disinstallando il gioco si
 perdono.
+
+## Licenza
+
+Copyright (c) 2026 Smercury, Loft 3D Game. Tutti i diritti riservati.
+
+Puoi scaricare Filamento, giocarci gratis e pubblicare video delle tue partite. Per ripubblicarlo,
+riusarne delle parti o venderlo serve un permesso scritto: i dettagli sono in [LICENSE](LICENSE).
+I componenti di altri autori e le loro licenze sono in [LICENZE-TERZI.txt](LICENZE-TERZI.txt).
